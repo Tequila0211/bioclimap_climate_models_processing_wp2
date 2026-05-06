@@ -1,0 +1,27 @@
+paths:
+  input_directory: "C:/Users/Usuario/Documents/PhD Cristian/0. PhD Documents/1. WP2/0. climate-data/1. GermanEmsamble/0. RCP45/rh/2m_relative_humidity_rcp_4_5_2040-2044"
+  output_directory: "C:/Users/Usuario/Documents/PhD Cristian/0. PhD Documents/1. WP2/0. climate-data/1. GermanEmsamble/0. RCP45/rh_iberianpeninsula"
+
+# Define the coordinates to crop to (always use standard Lat/Lon degrees)
+target_region:
+  lat_min: 35.7000
+  lat_max: 43.8000
+  lon_min: -9.5500
+  lon_max: 4.4500
+
+#Define Region name for the cut file
+region_name: "Iberian_Peninsula" 
+
+# Information about the input dataset
+dataset_info:
+  # Set to true if the input data uses a rotated pole (like CORDEX datasets)
+  is_rotated_pole: true 
+  
+# Advanced standardisation:
+# If your NetCDF files have non-standard variable names for coordinates,
+# you can specify them here. The defaults below are standard for CORDEX.
+variable_names:
+  lat_2d: "lat"       # The 2D latitude variable name (if rotated) or 1D if standard
+  lon_2d: "lon"       # The 2D longitude variable name
+  rotated_lat: "rlat" # The 1D rotated latitude dimension (only used if is_rotated_pole is true)
+  rotated_lon: "rlon" # The 1D rotated longitude dimension (only used if is_rotated_pole is true)
