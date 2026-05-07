@@ -1,0 +1,40 @@
+# =============================================================================
+# Elevation Mapping Configuration
+# =============================================================================
+# Define the Region of Interest (ROI) and credentials for DEM downloads.
+
+# Region of Interest (ROI) - Bounding Box
+# Example: Sierra Nevada region (Spain)
+roi:
+  name: "iberian_peninsula"
+  min_lon: -9.5500
+  max_lon: 4.4500
+  min_lat: 35.7000
+  max_lat: 43.8000
+  crs: "EPSG:4326"
+
+# Output settings
+output:
+  directory: "output"
+  alos_filename: "alos_palsar_dem_12m.tif"
+  copernicus_filename: "copernicus_dem_90m.tif"
+
+# =============================================================================
+# Credentials
+# =============================================================================
+# IMPORTANT: Replace placeholder values with your actual credentials.
+#
+# 1. NASA Earthdata (for ALOS PALSAR 12.5m via ASF)
+#    Register free at: https://urs.earthdata.nasa.gov/
+#
+# 2. OpenTopography API Key (for Copernicus DEM 90m)
+#    Register free at: https://opentopography.org/
+#    Get your key from: My Account > Request API Key
+# =============================================================================
+
+credentials:
+  earthdata:
+    username: "cristian.250@hotmail.com"
+    password: "Tequila123**"
+  opentopography:
+    api_key: " 09bd892d62510081d50d5f5a1a53b930"
